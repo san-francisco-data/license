@@ -1,5 +1,5 @@
 <p align="center" width="100%">
-  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+  <img height="250" src="https://github.com/san-francisco-data/.github/blob/main/assets/logo.svg" />
 </p>
 
 # The San Francisco License (SF License)
