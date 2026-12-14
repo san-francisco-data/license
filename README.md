@@ -4,7 +4,7 @@
 
 # The San Francisco License (SF License)
 
-A permissive open source license. Nothing groundbreaking here.
+A permissive open source license maintained by San Francisco Data, an independent community project. It is not issued or endorsed by the City and County of San Francisco.
 
 ## What is this?
 
